@@ -1,6 +1,7 @@
 package xyz.pbsi.betterBedrockMenus;
 
 import ch.njol.skript.Skript;
+import org.bstats.bukkit.Metrics;
 import org.bukkit.Bukkit;
 import org.bukkit.configuration.file.FileConfiguration;
 import org.bukkit.plugin.java.JavaPlugin;
@@ -11,7 +12,6 @@ import xyz.pbsi.betterBedrockMenus.Listeners.ChatListener;
 import xyz.pbsi.betterBedrockMenus.Listeners.ChestInteract;
 import xyz.pbsi.betterBedrockMenus.Listeners.PlayerJoin;
 import xyz.pbsi.betterBedrockMenus.Skript.Module;
-import xyz.pbsi.betterBedrockMenus.Utils.Metrics;
 import xyz.pbsi.betterBedrockMenus.Utils.UpdateChecker;
 
 import java.io.File;
